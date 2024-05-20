@@ -1,5 +1,5 @@
 Welcome to the 2_Data_Visualisation_Seek.com.au wiki!
-![1  Dataset description](https://github.com/amitgrewal4/2_Data_Visualisation_Seek.com.au/assets/140138833/80fb51bc-9fc6-4a22-a0c0-8f0c85df0d56)
+
 ![2  Job posting in IT sector](https://github.com/amitgrewal4/2_Data_Visualisation_Seek.com.au/assets/140138833/baf9f7d9-42d8-4730-82c5-a29046c7ab07)
 ![3  Job posts by Job type](https://github.com/amitgrewal4/2_Data_Visualisation_Seek.com.au/assets/140138833/5722da01-b066-4613-a05b-f15734155927)
 ![4  Jobs number in each categories](https://github.com/amitgrewal4/2_Data_Visualisation_Seek.com.au/assets/140138833/98a1a5f2-6757-4278-85c5-2b1cb0b86dee)
